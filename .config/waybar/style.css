@@ -1,0 +1,56 @@
+@define-color focus #00ffff;
+@define-color urgent rgba(227, 81, 73,  1);
+@define-color black #000000;
+
+* {
+    /* `otf-font-awesome` is required to be installed for icons */
+    font-family: JetbrainsMono Nerd Font Propo;
+    font-size: 12px;
+}
+
+window#waybar {
+    background-color: rgba(0, 0, 0, 0.8);
+    color: #ffffff;
+}
+
+#workspaces button {
+	padding: 3px;
+	margin: 7px 0px 7px 7px;
+	background: transparent;
+	border-radius: 2px;
+	color: white;
+}
+
+#workspaces button.focused {
+	background: @focus;
+	color: black;
+}
+
+#workspaces button.urgent {
+	background: @urgent;
+}
+
+#battery {
+	border-radius: 2px;
+	padding: 5px 8px;
+	margin: 5px 10px 5px 0px;
+}
+
+#cpu {
+	border-radius: 2px;
+	padding: 5px 8px;
+	margin: 5px 10px 5px 0px;
+}
+
+#memory {
+	border-radius: 2px;
+	padding: 5px 8px;
+	margin: 5px 10px 5px 0px;
+}
+
+#network {
+	border-radius: 2px;
+	padding: 5px 8px;
+	margin: 5px 10px 5px 0px; 
+}
+
